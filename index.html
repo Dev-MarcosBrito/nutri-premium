@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Dra. Clara Mendes | Nutrição Funcional e Longevidade</title>
+    <meta name="description" content="Nutrição personalizada focada em emagrecimento definitivo, performance e longevidade. Agende sua consulta com a Dra. Clara Mendes e transforme sua relação com a comida.">
+    <meta name="keywords" content="nutricionista, emagrecimento, performance esportiva, longevidade, reeducação alimentar, dieta personalizada">
+    <meta property="og:title" content="Dra. Clara Mendes - Nutrição além da dieta">
+    <meta property="og:description" content="Método exclusivo que une ciência e comportamento. Descubra sua melhor versão.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="URL-DA-SUA-FOTO.jpg">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Physician",
+      "name": "Dra. Clara Mendes",
+      "image": "URL-DA-FOTO",
+      "description": "Nutricionista especialista em emagrecimento e longevidade.",
+      "telephone": "+5511999999999",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Av. Paulista, 1000",
+        "addressLocality": "São Paulo",
+        "addressRegion": "SP",
+        "postalCode": "01310-100",
+        "addressCountry": "BR"
+      },
+      "priceRange": "$$$"
+    }
+    </script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;400;500;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['DM Sans', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        // Paleta "Earth Luxury"
+                        brand: {
+                            bg: '#FAF9F6',      // Off-white (Papel)
+                            dark: '#1C1917',    // Warm Black
+                            primary: '#A67C52', // Bronze/Gold Muted
+                            accent: '#D4A373',  // Sand
+                            soft: '#E5E0D8',    // Beige
+                            clay: '#BC6C25'     // Terracota suave (para CTAs)
+                        }
+                    },
+                    animation: {
+                        'fade-in-up': 'fadeInUp 1s ease-out forwards',
+                        'float': 'float 6s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        fadeInUp: {
+                            '0%': { opacity: '0', transform: 'translateY(30px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Smooth Scroll & Typography fixes */
+        html { scroll-behavior: smooth; }
+        body { -webkit-font-smoothing: antialiased; }
+        
+        /* Efeito sutil nas imagens */
+        .img-mask {
+            mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
+            -webkit-mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
+        }
+    </style>
+</head>
+<body class="bg-brand-bg text-brand-dark font-sans overflow-x-hidden selection:bg-brand-primary selection:text-white">
+
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 py-6">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <a href="#" class="group flex flex-col leading-none">
+                <span class="font-serif text-2xl font-bold tracking-tight group-hover:text-brand-primary transition-colors">Clara Mendes<span class="text-brand-primary">.</span></span>
+                <span class="text-[10px] uppercase tracking-[0.2em] text-gray-500 group-hover:text-brand-dark transition-colors">Nutrição & Longevidade</span>
+            </a>
+
+            <div class="hidden md:flex items-center gap-10">
+                <a href="#metodo" class="text-sm font-medium text-gray-600 hover:text-brand-primary transition-colors uppercase tracking-wide">O Método</a>
+                <a href="#servicos" class="text-sm font-medium text-gray-600 hover:text-brand-primary transition-colors uppercase tracking-wide">Programas</a>
+                <a href="#resultados" class="text-sm font-medium text-gray-600 hover:text-brand-primary transition-colors uppercase tracking-wide">Histórias</a>
+                <a href="https://wa.me/5511999999999" class="px-8 py-3 rounded-full font-medium text-white bg-brand-dark hover:bg-brand-primary transition-all transform hover:-translate-y-1 shadow-lg text-sm flex items-center gap-2">
+                    Agendar Avaliação
+                </a>
+            </div>
+
+            <button id="mobile-menu-btn" class="md:hidden text-brand-dark p-2">
+                <i data-lucide="menu" class="w-8 h-8"></i>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden absolute top-full left-0 w-full bg-white/95 backdrop-blur-md border-b border-brand-soft py-8 px-6 flex flex-col gap-6 md:hidden shadow-xl">
+            <a href="#metodo" class="text-lg font-serif text-brand-dark">O Método</a>
+            <a href="#servicos" class="text-lg font-serif text-brand-dark">Programas</a>
+            <a href="#resultados" class="text-lg font-serif text-brand-dark">Histórias Reais</a>
+            <a href="https://wa.me/5511999999999" class="w-full px-8 py-4 rounded-full font-bold bg-brand-primary text-white text-center shadow-lg">
+                Agendar via WhatsApp
+            </a>
+        </div>
+    </nav>
+
+    <section class="relative min-h-screen flex items-center pt-24 pb-12 overflow-hidden">
+        <div class="absolute top-0 right-0 w-1/3 h-full bg-[#EAE6DF] opacity-40 -z-10"></div>
+        <div class="absolute bottom-0 left-0 w-96 h-96 bg-brand-accent/10 rounded-full blur-3xl -z-10"></div>
+        
+        <div class="container mx-auto px-6 grid md:grid-cols-2 gap-12 lg:gap-20 items-center">
+            
+            <div class="animate-fade-in-up order-2 md:order-1 relative">
+                <div class="inline-block border-b border-brand-primary mb-6 pb-1">
+                    <span class="text-brand-primary text-xs font-bold uppercase tracking-[0.2em]">Nutrição Baseada em Evidências</span>
+                </div>
+                
+                <h1 class="text-5xl md:text-6xl lg:text-7xl font-serif font-medium text-brand-dark leading-[1.1] mb-8">
+                    Não é sobre dieta.<br>
+                    É sobre <span class="italic text-brand-primary">liberdade.</span>
+                </h1>
+                
+                <p class="text-lg text-gray-600 leading-relaxed max-w-lg mb-10 border-l-2 border-brand-soft pl-6">
+                    Redescubra o prazer de comer e conquiste o corpo que você deseja, sem neuras e sem restrições impossíveis. Um protocolo desenhado para a sua rotina real.
+                </p>
+
+                <div class="flex flex-col sm:flex-row gap-5">
+                    <a href="https://wa.me/5511999999999" class="px-10 py-4 rounded-full font-medium text-white bg-brand-clay hover:bg-brand-primary transition-all shadow-xl hover:shadow-2xl flex items-center justify-center gap-3 group">
+                        Começar Transformação <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                    <a href="#metodo" class="px-10 py-4 rounded-full font-medium text-brand-dark border border-brand-dark/20 hover:bg-white hover:border-transparent hover:shadow-lg transition-all flex items-center justify-center gap-2">
+                        Entender o Método
+                    </a>
+                </div>
+
+                <div class="mt-12 flex items-center gap-4">
+                    <div class="flex -space-x-3">
+                        <img class="w-10 h-10 rounded-full border-2 border-brand-bg object-cover" src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&q=80&w=100" alt="Cliente">
+                        <img class="w-10 h-10 rounded-full border-2 border-brand-bg object-cover" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=100" alt="Cliente">
+                        <div class="w-10 h-10 rounded-full border-2 border-brand-bg bg-brand-soft flex items-center justify-center text-xs font-bold text-brand-dark">+1k</div>
+                    </div>
+                    <p class="text-sm text-gray-500 font-medium">Vidas transformadas em 10 anos de clínica.</p>
+                </div>
+            </div>
+
+            <div class="order-1 md:order-2 relative h-full flex justify-center md:justify-end animate-fade-in-up" style="animation-delay: 0.2s;">
+                <div class="relative w-[85%] md:w-[80%] aspect-[3/4]">
+                    <div class="absolute top-6 -right-6 w-full h-full border-2 border-brand-primary/30 rounded-t-[100px] rounded-b-xl hidden md:block"></div>
+                    
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                         alt="Dra Clara Mendes Nutricionista" 
+                         loading="lazy"
+                         class="relative w-full h-full object-cover rounded-t-[100px] rounded-b-xl shadow-2xl z-10 img-mask bg-brand-soft">
+                    
+                    <div class="absolute bottom-10 -left-10 z-20 bg-white/95 backdrop-blur p-5 rounded-xl shadow-[0_20px_50px_rgba(0,0,0,0.1)] max-w-[200px] animate-float">
+                        <div class="flex items-center gap-3 mb-2">
+                            <div class="bg-green-100 p-2 rounded-full">
+                                <i data-lucide="leaf" class="w-5 h-5 text-green-700"></i>
+                            </div>
+                            <span class="text-xs font-bold text-gray-400 uppercase">Foco</span>
+                        </div>
+                        <p class="font-serif font-bold text-lg leading-tight text-brand-dark">Longevidade & Vitalidade</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="metodo" class="py-24 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div class="relative">
+                    <div class="grid grid-cols-2 gap-4">
+                        <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&q=80&w=400" class="rounded-2xl object-cover h-64 w-full mb-8 translate-y-8 shadow-lg" alt="Alimentação Saudável">
+                        <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&q=80&w=400" class="rounded-2xl object-cover h-64 w-full shadow-lg" alt="Atividade Física">
+                    </div>
+                    <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-brand-dark text-white w-32 h-32 rounded-full flex flex-col items-center justify-center text-center shadow-xl border-4 border-white">
+                        <span class="text-3xl font-serif font-bold">10+</span>
+                        <span class="text-xs uppercase tracking-wider">Anos de<br>Exp.</span>
+                    </div>
+                </div>
+
+                <div>
+                    <span class="text-brand-primary font-bold uppercase tracking-widest text-xs mb-2 block">Dra. Clara Mendes</span>
+                    <h2 class="text-3xl md:text-5xl font-serif text-brand-dark mb-6 leading-tight">
+                        Nutrir o corpo é um ato de <span class="italic text-brand-clay">respeito próprio.</span>
+                    </h2>
+                    
+                    <p class="text-gray-600 mb-6 leading-relaxed text-lg">
+                        Esqueça as dietas de gaveta. Minha abordagem une a precisão da nutrição clínica com uma visão comportamental humanizada.
+                    </p>
+                    <p class="text-gray-600 mb-8 leading-relaxed">
+                        Eu não entrego apenas um papel com o que comer. Eu desenho uma estratégia que se adapta à sua vida social, aos seus gostos e à sua rotina, garantindo que os resultados sejam definitivos, não passageiros.
+                    </p>
+
+                    <div class="space-y-4 border-t border-brand-soft pt-8">
+                        <div class="flex items-center gap-4">
+                            <i data-lucide="check" class="text-brand-primary w-6 h-6"></i>
+                            <span class="text-brand-dark font-medium">Especialista em Saúde da Mulher</span>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <i data-lucide="check" class="text-brand-primary w-6 h-6"></i>
+                            <span class="text-brand-dark font-medium">Pós-graduada em Nutrição Esportiva</span>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <i data-lucide="check" class="text-brand-primary w-6 h-6"></i>
+                            <span class="text-brand-dark font-medium">Mentora de hábitos saudáveis</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicos" class="py-24 bg-brand-bg relative">
+        <div class="absolute inset-0 opacity-[0.03]" style="background-image: url('https://www.transparenttextures.com/patterns/linen.png');"></div>
+
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-brand-primary font-bold uppercase tracking-widest text-xs">Protocolos Exclusivos</span>
+                <h2 class="text-3xl md:text-4xl font-serif text-brand-dark mt-3 mb-6">Escolha o seu caminho</h2>
+                <p class="text-gray-600">Cada organismo é único. Nossos programas são desenhados para atender demandas específicas com precisão.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-10 rounded-xl shadow-sm hover:shadow-2xl transition-all duration-500 border border-brand-soft group hover:-translate-y-2">
+                    <div class="w-14 h-14 bg-brand-bg rounded-full flex items-center justify-center mb-8 group-hover:bg-brand-dark transition-colors duration-300">
+                        <i data-lucide="sparkles" class="w-6 h-6 text-brand-dark group-hover:text-brand-primary transition-colors"></i>
+                    </div>
+                    <h3 class="text-2xl font-serif font-bold text-brand-dark mb-4">Emagrecimento Definitivo</h3>
+                    <p class="text-gray-600 leading-relaxed mb-8">
+                        Para quem cansou do efeito sanfona. Focamos em densidade nutricional e saciedade para você perder gordura mantendo o prazer de comer.
+                    </p>
+                    <a href="https://wa.me/5511999999999" class="text-brand-primary font-bold text-sm uppercase tracking-wider flex items-center gap-2 group-hover:gap-3 transition-all">
+                        Saiba mais <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+
+                <div class="bg-brand-dark p-10 rounded-xl shadow-xl hover:shadow-2xl transition-all duration-500 border border-brand-dark group hover:-translate-y-2 transform md:-translate-y-4">
+                    <div class="w-14 h-14 bg-brand-primary/20 rounded-full flex items-center justify-center mb-8">
+                        <i data-lucide="zap" class="w-6 h-6 text-brand-primary"></i>
+                    </div>
+                    <h3 class="text-2xl font-serif font-bold text-white mb-4">Alta Performance</h3>
+                    <p class="text-gray-400 leading-relaxed mb-8">
+                        Nutrição estratégica para atletas e praticantes de atividade física. Otimize sua recuperação, ganhe massa magra e tenha energia de sobra.
+                    </p>
+                    <a href="https://wa.me/5511999999999" class="text-brand-primary font-bold text-sm uppercase tracking-wider flex items-center gap-2 group-hover:gap-3 transition-all">
+                        Saiba mais <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+
+                <div class="bg-white p-10 rounded-xl shadow-sm hover:shadow-2xl transition-all duration-500 border border-brand-soft group hover:-translate-y-2">
+                    <div class="w-14 h-14 bg-brand-bg rounded-full flex items-center justify-center mb-8 group-hover:bg-brand-dark transition-colors duration-300">
+                        <i data-lucide="heart-handshake" class="w-6 h-6 text-brand-dark group-hover:text-brand-primary transition-colors"></i>
+                    </div>
+                    <h3 class="text-2xl font-serif font-bold text-brand-dark mb-4">Longevidade Saudável</h3>
+                    <p class="text-gray-600 leading-relaxed mb-8">
+                        Prevenção de doenças e modulação hormonal natural através da comida. Envelheça com autonomia, vitalidade e beleza.
+                    </p>
+                    <a href="https://wa.me/5511999999999" class="text-brand-primary font-bold text-sm uppercase tracking-wider flex items-center gap-2 group-hover:gap-3 transition-all">
+                        Saiba mais <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="resultados" class="py-24 bg-white overflow-hidden">
+        <div class="container mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                 <div class="order-2 lg:order-1">
+                    <span class="text-brand-primary font-bold uppercase tracking-widest text-xs mb-2 block">Casos Reais</span>
+                    <h2 class="text-3xl md:text-4xl font-serif text-brand-dark mb-8 leading-tight">
+                        Resultados que vão além da balança.
+                    </h2>
+                    
+                    <div class="flex flex-col gap-8">
+                        <div class="border-l-4 border-brand-primary pl-6 py-2">
+                            <p class="text-xl italic text-gray-700 mb-4 font-serif">"A Dra. Clara mudou minha relação com a comida. Perdi 12kg em 4 meses, mas o principal foi recuperar minha autoestima e parar de ter medo de carboidratos."</p>
+                            <div class="flex items-center gap-3">
+                                <span class="font-bold text-brand-dark">Juliana M.</span>
+                                <span class="text-gray-400 text-sm">•</span>
+                                <span class="text-sm text-brand-clay font-medium">Protocolo Emagrecimento</span>
+                            </div>
+                        </div>
+
+                        <div class="border-l-4 border-brand-soft pl-6 py-2">
+                            <p class="text-xl italic text-gray-700 mb-4 font-serif">"Sou triatleta amador e estava estagnado. Com o ajuste na dieta, baixei meu tempo em 15% e a recuperação muscular melhorou absurdamente."</p>
+                            <div class="flex items-center gap-3">
+                                <span class="font-bold text-brand-dark">Roberto S.</span>
+                                <span class="text-gray-400 text-sm">•</span>
+                                <span class="text-sm text-brand-clay font-medium">Protocolo Performance</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-10">
+                        <a href="#agendar" class="text-brand-dark font-bold border-b-2 border-brand-primary pb-1 hover:text-brand-primary transition-colors inline-flex items-center gap-2">
+                            Ler mais depoimentos no Google <i data-lucide="external-link" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                 </div>
+                 
+                 <div class="order-1 lg:order-2 relative">
+                     <div class="bg-brand-bg rounded-[2rem] p-8 md:p-12 relative z-10">
+                         <div class="grid grid-cols-2 gap-8">
+                             <div class="text-center">
+                                 <span class="block text-4xl md:text-5xl font-serif font-bold text-brand-primary mb-2">98%</span>
+                                 <span class="text-sm text-gray-500 uppercase tracking-wide">De satisfação</span>
+                             </div>
+                             <div class="text-center">
+                                 <span class="block text-4xl md:text-5xl font-serif font-bold text-brand-primary mb-2">8kg</span>
+                                 <span class="text-sm text-gray-500 uppercase tracking-wide">Média perdida (3 meses)</span>
+                             </div>
+                             <div class="text-center col-span-2 pt-8 border-t border-brand-dark/10">
+                                 <span class="block text-4xl md:text-5xl font-serif font-bold text-brand-dark mb-2">1.200+</span>
+                                 <span class="text-sm text-gray-500 uppercase tracking-wide">Consultas Realizadas</span>
+                             </div>
+                         </div>
+                     </div>
+                     <div class="absolute -top-6 -right-6 w-full h-full border-2 border-brand-primary/20 rounded-[2rem] -z-0"></div>
+                 </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="agendar" class="py-24 bg-brand-dark text-white relative overflow-hidden">
+        <div class="absolute inset-0 opacity-20 bg-[url('https://www.transparenttextures.com/patterns/wood-pattern.png')]"></div>
+        
+        <div class="container mx-auto px-6 text-center relative z-10">
+            <h2 class="text-3xl md:text-5xl font-serif font-medium mb-8 leading-tight">
+                Seu corpo é o único lugar<br>que você tem para viver.
+            </h2>
+            <p class="text-lg text-gray-300 mb-12 max-w-2xl mx-auto font-light">
+                Cuide dele com a excelência que ele merece. Agenda aberta para novos pacientes em São Paulo e Online.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row justify-center gap-6">
+                <a href="https://wa.me/5511999999999" class="px-10 py-5 rounded-full font-bold bg-brand-primary text-white hover:bg-white hover:text-brand-dark transition-all transform hover:-translate-y-1 shadow-2xl flex items-center justify-center gap-3 text-lg">
+                   <i data-lucide="calendar-check" class="w-5 h-5"></i> Agendar Minha Consulta
+                </a>
+            </div>
+            <p class="mt-8 text-sm text-gray-500 uppercase tracking-widest">
+                Disponibilidade Limitada • Atendimento Exclusivo
+            </p>
+        </div>
+    </section>
+
+    <footer class="bg-brand-bg text-brand-dark pt-20 pb-10 border-t border-brand-soft">
+        <div class="container mx-auto px-6 grid md:grid-cols-4 gap-12 mb-16">
+            <div class="md:col-span-2">
+                <span class="font-serif text-2xl font-bold tracking-tight mb-6 block">Clara Mendes<span class="text-brand-primary">.</span></span>
+                <p class="text-gray-600 leading-relaxed max-w-xs mb-8">
+                    Nutrição funcional com olhar integrativo. Ajudando você a construir sua melhor versão, dia após dia.
+                </p>
+                <div class="flex gap-4">
+                    <a href="#" class="w-10 h-10 border border-brand-dark/20 rounded-full flex items-center justify-center hover:bg-brand-dark hover:text-white transition-all"><i data-lucide="instagram" class="w-4 h-4"></i></a>
+                    <a href="#" class="w-10 h-10 border border-brand-dark/20 rounded-full flex items-center justify-center hover:bg-brand-dark hover:text-white transition-all"><i data-lucide="linkedin" class="w-4 h-4"></i></a>
+                    <a href="#" class="w-10 h-10 border border-brand-dark/20 rounded-full flex items-center justify-center hover:bg-brand-dark hover:text-white transition-all"><i data-lucide="mail" class="w-4 h-4"></i></a>
+                </div>
+            </div>
+            
+            <div>
+                <h4 class="font-bold text-sm uppercase tracking-widest mb-6 text-brand-primary">Navegação</h4>
+                <ul class="space-y-4 text-gray-600 text-sm">
+                    <li><a href="#metodo" class="hover:text-brand-primary transition-colors">O Método</a></li>
+                    <li><a href="#servicos" class="hover:text-brand-primary transition-colors">Programas</a></li>
+                    <li><a href="#resultados" class="hover:text-brand-primary transition-colors">Depoimentos</a></li>
+                    <li><a href="#agendar" class="hover:text-brand-primary transition-colors">Agendamento</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="font-bold text-sm uppercase tracking-widest mb-6 text-brand-primary">Consultório</h4>
+                <ul class="space-y-4 text-gray-600 text-sm">
+                    <li class="flex items-start gap-3">
+                        <i data-lucide="map-pin" class="w-4 h-4 mt-1 text-brand-primary"></i>
+                        Av. Paulista, 1000 - Cj 101<br>Jardins - São Paulo, SP
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="clock" class="w-4 h-4 text-brand-primary"></i>
+                        Seg a Sex: 09h às 19h
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="phone" class="w-4 h-4 text-brand-primary"></i>
+                        (11) 99999-9999
+                    </li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="container mx-auto px-6 border-t border-brand-dark/5 pt-8 text-center md:text-left flex flex-col md:flex-row justify-between items-center text-xs text-gray-400">
+            <p>&copy; 2024 Dra. Clara Mendes. Todos os direitos reservados. CRN-3 12345.</p>
+            <p class="mt-2 md:mt-0">Desenvolvido com excelência.</p>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+
+        // Navbar Scroll Logic
+        const navbar = document.getElementById('navbar');
+        
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 20) {
+                navbar.classList.add('bg-white/95', 'backdrop-blur-md', 'shadow-sm', 'py-4');
+                navbar.classList.remove('py-6');
+            } else {
+                navbar.classList.remove('bg-white/95', 'backdrop-blur-md', 'shadow-sm', 'py-4');
+                navbar.classList.add('py-6');
+            }
+        });
+
+        // Mobile Menu Logic
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
